@@ -1,0 +1,1 @@
+&copy; [Datapac](www.datapac.sk) s.r.o. 2019
