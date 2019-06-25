@@ -14,6 +14,8 @@ Pomocou OECConfigurátora je možné manuálne doposlať správy cez menu Doposl
 
 ## Doposlanie cez API
 OEC API poskytuje metódy
+
 ```GET /oec/api/resend/{CashRegisterCode} - začne doposielanie pre zvolenú pokladňu
+
 ```GET /oec/api/resendAll - začne doposielanie pre všetky definované pokladne
 
