@@ -1,6 +1,6 @@
 # Postup nastavenia tlačiarne cez USB a CUPS
 
-1. http://<adresa>:6631/ 
+1. http://adresa_oec:6631/ 
 2. [[/images/cups_prn_modify.png|Modify printer]]
 3. [[/images/cups_prn_modify_local.png|Modify local printer]]
 4. V Local Printers uvidíte pripojenú tlačiareň. Bude mat názov Unknown, Epson, Bixlolon. Zvoľte ju a následne postupujte ďalej
