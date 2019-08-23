@@ -1,5 +1,5 @@
 # Konfigurácia priamej tlače na tlačiareň
-Adresa tlačiarne môže byť nastavená nasledovnými spôsobmi
+Adresa tlačiarne môže byť nastavená nasledovnými spôsobmi (dostupné od update 04)
 * prnx - CUPS is used
 * /dev/usb/lpx - printing to USB printer, where x is the printer number. /dev/usb/lp0 usually
 * /dev/ttyUSBx - printing to printer connected using USB2Serial adapter
@@ -12,7 +12,7 @@ Parameteres can be attached to the printer address
 ```
 ?[baud=baudrate][+handshake=none|rts|dtr][+striplf][+delaytime=delay][+delayafterbytes=bytes]
 ```
-* baud=baudrate - baudrate for printer communication. Valid and mandatory only for /dev/ttyUSBx. Default 19200
+* ```baud=baudrate``` - baudrate for printer communication. Valid and mandatory only for /dev/ttyUSBx. Default 19200
 * handshake=none|rts|dtr - handshake for printer communication none, RTS/CTS or DTR/DSR. Default is none. Valid only for USB2Serial or direct serial attached printers
 * striplf - If specified, LF character is stripped from the printer output. Default is do not strip LF
 * delaytime=delay - Delay in ms after sending output to the printer. Default 1000
