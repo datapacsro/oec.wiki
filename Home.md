@@ -3,5 +3,5 @@
 [Datapac OEC FAQ](Datapac-OEC-FAQ)
 
 Tlačiarne
-* [Konfigurácia priamej tlače)[Konfigur%C3%A1cia-priamej-tla%C4%8De-na-tla%C4%8Diare%C5%88]
+* [Konfigurácia priamej tlače](https://github.com/datapacsro/oec/wiki/Konfigur%C3%A1cia-priamej-tla%C4%8De-na-tla%C4%8Diare%C5%88)
 
