@@ -1,4 +1,4 @@
-# Ako zistiť verziu software OEC.LAN
+# Ako zistiť verziu software OEC
 
 ```
 http://<adresa>/oec/health
