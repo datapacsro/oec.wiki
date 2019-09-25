@@ -14,3 +14,4 @@
 ## Iné
 * [Doposielanie správ](Doposielanie-spr%C3%A1v)
 * [Kópia dokladu](K%C3%B3pia-dokladu)
+* [Ako zistiť verziu OEC](https://github.com/datapacsro/oec/wiki/Ako-zisti%C5%A5-verziu-software-OEC.LAN)
