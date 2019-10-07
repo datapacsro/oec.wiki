@@ -1,5 +1,11 @@
 # Nastavenie pre rôzne modely tlačiarní
 
+> Upozornenie: Zodpovednosť za správne nastavenie sekvencií na tlač má podnikateľ alebo organizácia, ktorá podnikateľovi zabezpečuje konfiguráciu zariadenia.
+> Podľa zákona doklad musí
+> - obsahovať QR kód
+> - tlačiť všetky slovenské diakritické znaky
+> Po konfigurácii tlačových parametrov VŽDY vykonajte test či tlač spĺňa tieto podmienky
+
 |Tlačiareň|QR sekvencia|Orezanie papiera|Sekvencia na kódovú stránku|Kódova stránka|Otvorenie zásuvky|Dokumentácia|
 |----|----|----|----|----|----|----|
 |Diebold|\x1B\x61\x31\x1D\x28\x6B\x04\x00\x31\x41\x32\x00\x1D\x28\x6B\x03\x00\x31\x43\x05\x1D\x28\x6B\x03\x00\x31\x45\x31\x1D\x28\x6B[len:16]\x31\x50\x30[code]\x1D\x28\x6B\x03\x00\x31\x51\x30\x1B\x61\x30|\x0D\x0A\x0D\x0A\x0D\x0A\x0D\x0A\x0D\x0A\x0D\x0A\x1B\x69|\x1Bt\x02|ibm852|\x1B\x70\x30\x80\x80||
