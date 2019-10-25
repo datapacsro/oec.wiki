@@ -12,4 +12,4 @@
 * [Doposielanie správ](Doposielanie-spr%C3%A1v)
 * [Kópia dokladu](K%C3%B3pia-dokladu)
 * [Ako zistiť verziu OEC](Ako-zisti%C5%A5-verziu-software-OEC)
-* [Zmena lentého a zimného času](Zmena-letn%C3%A9ho-a-zimn%C3%A9ho-%C4%8Dasu)
+* [Zmena letného a zimného času](Zmena-letn%C3%A9ho-a-zimn%C3%A9ho-%C4%8Dasu)
