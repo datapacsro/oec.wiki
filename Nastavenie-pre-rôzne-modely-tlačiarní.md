@@ -4,6 +4,7 @@
 > Podľa zákona doklad musí
 > - obsahovať QR kód
 > - tlačiť všetky slovenské diakritické znaky
+> 
 > Po konfigurácii tlačových parametrov VŽDY vykonajte test či tlač spĺňa tieto podmienky
 
 |Tlačiareň|QR sekvencia|Orezanie papiera|Sekvencia na kódovú stránku|Kódova stránka|Otvorenie zásuvky|Dokumentácia|
