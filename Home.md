@@ -13,6 +13,7 @@
 * [Kópia dokladu](K%C3%B3pia-dokladu)
 * [Ako zistiť verziu OEC](Ako-zisti%C5%A5-verziu-software-OEC)
 * [Zmena letného a zimného času](Zmena-letn%C3%A9ho-a-zimn%C3%A9ho-%C4%8Dasu)
+* [Aktualizácia autentifikačných a identifikačných údajov](https://github.com/datapacsro/oec/wiki/Ako-aktualizova%C5%A5-autentifika%C4%8Dn%C3%A9-a-identifika%C4%8Dn%C3%A9-%C3%BAdaje)
 
 ## Externé odkazy
 * [Usmernenie Finančnej správy k práci s hotovosťou v eKasa](https://www.financnasprava.sk/_img/pfsedit/Dokumenty_PFS/Zverejnovanie_dok/Aktualne/ERP_VRP/2020/2020.01.02_ekasa_vklad_vyber.pdf)
