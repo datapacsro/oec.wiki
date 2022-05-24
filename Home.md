@@ -1,5 +1,8 @@
 # Datapac OEC wiki
 
+## Nové
+[Zrušenie 1 a 2 centoviek](Zru%C5%A1enie-1-a-2-centoviek-a-zaokr%C3%BAh%C4%BEovanie)
+
 ## FAQ a časté chyby
 [Datapac OEC FAQ](Datapac-OEC-FAQ)
 
