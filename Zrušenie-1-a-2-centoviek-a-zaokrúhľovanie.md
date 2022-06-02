@@ -7,9 +7,12 @@ Položky, rozpis DPH (základ dane a daň) ostávajú bez zmeny, zaokrúhli sa p
 
 ### Nutné úpravy, ktoré musíte spraviť v pokladni
 * Vyplniť Amount zaokrúhlenou sumou
-
-### Odporúčané úpravy, ktoré môžete urobiť v pokladni
 * Doplniť do tlačovej šablóny tlač zaokrúhlenia aby zákazník mal jasnú informáciu o tom prečo je rozdiel medzi súčtom položiek a výslednou sumou
+
+### Usmernenie MF SR k zaokrúhľovaniu
+> Dôležité: sumy 0.01€ a 0.02€ sa zaokrúhľujú nahor na 0.05€. Ostatné sumy sa zaokrúhľujú matematicky
+
+https://www.mfsr.sk/sk/media/tlacove-spravy/novela-zakona-cenach.html?forceBrowserDetector=blind
 
 ### OEC
 OEC v aktuálnej verzii korektne spracuje požiadavku od pokladne aj so zaokrúhlenou výslednou sumou (Amount). Zatiaľ neplánujeme robiť žiadne úpravy na tlač zaokrúhlenia nakoľko od vás, integrátorov, neevidujeme v tomto smere žiadne požiadavky. Ak máte požiadavku na úpravu, prosím vyplňte tento krátky formulár <https://bit.ly/oec12cent>
