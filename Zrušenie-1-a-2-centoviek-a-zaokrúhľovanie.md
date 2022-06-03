@@ -2,7 +2,7 @@ Od 1.7.2022 sa na Slovensku zrušia 1 a 2 centovky. Pri platbe hotovosťou bude 
 Finančná správa nevyžaduje v súvislosti s eKasa žiadne úpravy dátovej správy a teda ani odosielanie výsledného zaokrúhlenia hotovosti. 
 ### Vyjadrenie FS:
 > Štruktúra dátovej správy ostáva bez zmeny. ORP, v prípade platby v hotovosti, zašle do systému e-Kasa už zaokrúhlenú celkovú sumu dokladu (Amount). Iné údaje o zaokrúhlení v rámci dátovej správy už ORP na server e-Kasa zasielať nebude.
-V dátovej správe sa nebude uvádzať žiadny ďalší údaj o zaokrúhlení. Hodnota zaokrúhlenia nebude uvádzaná ako položka (Item) a nebude je priraďovaná žiadna sadzba dane z pridanej hodnoty. Zaokrúhlenie nebude mať spätný vplyv na rozpis dane z pridanej hodnoty na pokladničnom doklade ani na hodnotu predávaných položiek. Hodnoty základu dane a dane z pridanej hodnoty sa vypočítajú z cien položiek (Item) a zaokrúhli sa až výsledná suma dokladu bez vplyvu na základ dane a daň z pridanej hodnoty na pokladničnom doklade (výpočet základu dane a dane z pridanej hodnoty bude zo sumy pred zaokrúhlením).
+**V dátovej správe sa nebude uvádzať žiadny ďalší údaj o zaokrúhlení. Hodnota zaokrúhlenia nebude uvádzaná ako položka (Item) a nebude je priraďovaná žiadna sadzba dane z pridanej hodnoty**. Zaokrúhlenie nebude mať spätný vplyv na rozpis dane z pridanej hodnoty na pokladničnom doklade ani na hodnotu predávaných položiek. Hodnoty základu dane a dane z pridanej hodnoty sa vypočítajú z cien položiek (Item) a zaokrúhli sa až výsledná suma dokladu bez vplyvu na základ dane a daň z pridanej hodnoty na pokladničnom doklade (výpočet základu dane a dane z pridanej hodnoty bude zo sumy pred zaokrúhlením).
 Položky, rozpis DPH (základ dane a daň) ostávajú bez zmeny, zaokrúhli sa pri hotovostnej platbe len hodnota pokladničného dokladu (amount).
 
 ### Nutné úpravy, ktoré musíte spraviť v pokladni
@@ -10,7 +10,7 @@ Položky, rozpis DPH (základ dane a daň) ostávajú bez zmeny, zaokrúhli sa p
 * Doplniť do tlačovej šablóny tlač zaokrúhlenia aby zákazník mal jasnú informáciu o tom prečo je rozdiel medzi súčtom položiek a výslednou sumou
 
 ### Usmernenie MF SR k zaokrúhľovaniu
-> Dôležité: sumy 0.01€ a 0.02€ sa zaokrúhľujú nahor na 0.05€. Ostatné sumy sa zaokrúhľujú matematicky
+> **Dôležité**: sumy 0.01€ a 0.02€ sa zaokrúhľujú nahor na 0.05€. Ostatné sumy sa zaokrúhľujú matematicky
 
 https://www.mfsr.sk/sk/media/tlacove-spravy/novela-zakona-cenach.html?forceBrowserDetector=blind
 
