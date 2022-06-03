@@ -15,7 +15,7 @@ Položky, rozpis DPH (základ dane a daň) ostávajú bez zmeny, zaokrúhli sa p
 https://www.mfsr.sk/sk/media/tlacove-spravy/novela-zakona-cenach.html?forceBrowserDetector=blind
 
 ### OEC
-OEC v aktuálnej verzii korektne spracuje požiadavku od pokladne aj so zaokrúhlenou výslednou sumou (Amount). Zatiaľ neplánujeme robiť žiadne úpravy na tlač zaokrúhlenia nakoľko od vás, integrátorov, neevidujeme v tomto smere žiadne požiadavky. Ak máte požiadavku na úpravu, prosím vyplňte tento krátky formulár <https://bit.ly/oec12cent>
+OEC v aktuálnej verzii korektne spracuje požiadavku od pokladne aj so zaokrúhlenou výslednou sumou (Amount). Zatiaľ neplánujeme robiť žiadne úpravy na tlač zaokrúhlenia nakoľko od vás, integrátorov, neevidujeme v tomto smere žiadne požiadavky. Ak máte požiadavku na úpravu, **prosím vyplňte tento krátky formulár** <https://bit.ly/oec12cent>
 
 
 ### Príklad dokladu so zaokrúhlením
